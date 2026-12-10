@@ -1,6 +1,6 @@
 # Meeting notes — Sprint Cycle VI
 
-Scrum Master: Clemenceau Senatus
+Scrum Master: All Members
 
 These notes are the two meetings for the last sprint. Attendees listed for each meeting are the four team members.
 
@@ -21,7 +21,7 @@ These notes are the two meetings for the last sprint. Attendees listed for each 
 
 ### Decisions
 
-1. **Scrum Master:** Clemenceau Senatus.
+1. **Scrum Master:** All Members.
 2. **The site stays in `Sprint Cycle VI`.** It continues the Cycle V screens and the MySQL database named `xpression`.
 3. **Nothing in the functional requirements stays as a note.** Messages, notifications, follows, portfolio featuring and archiving, review requests, nominations, invitations, feedback replies, and the administrator tools all write to the database.
 4. **Writing, Visual art, and Music stay the three media types.** Extra categories are genres and tags. Those three names cannot be removed.
