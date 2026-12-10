@@ -5,6 +5,7 @@ out
 *.log
 .env
 .env.*
+!Sprint Cycle VI/.env.example
 **/data/xpression.json
 **/data/*.tmp
 *.tsbuildinfo
